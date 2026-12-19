@@ -50,7 +50,8 @@ I build backend systems and geospatial applications that make complex data usefu
 ## Connect With Me
 
 <p align="left">
-<a href="https://josephigharo.com" target="blank">josephigharo.com</a>&nbsp;&nbsp;
+<a href="https://josephigharo.com" target="blank"><img align="center" src="https://api.iconify.design/mdi/web.svg?color=%230e75b6" alt="Website" height="30" width="40" /></a>
+<a href="mailto:hello@josephigharo.com"><img align="center" src="https://api.iconify.design/mdi/email.svg?color=%230e75b6" alt="Email" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/joseph-i-835316170" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/22263116" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" /></a>
 <a href="https://kaggle.com/igharojoseph" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" /></a>
