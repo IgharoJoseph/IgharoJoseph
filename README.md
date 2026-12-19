@@ -16,7 +16,7 @@ I build backend systems and geospatial applications that make complex data usefu
 - I work on backend development, data science and geospatial analysis, and trained through the ALX Backend Web Development and ALX Data Science programmes.
 - I build backend APIs, geospatial web platforms and data pipelines, mostly for environmental and socio-economic projects.
 - My work focuses on how software and data can help cities plan infrastructure and help communities respond to environmental problems.
-- Most of my work is in private repositories. A few public projects are below.
+- Most of my projects are in private repositories. A few public projects are below.
 - Happy to collaborate on backend, geospatial or data projects.
 
 ---
